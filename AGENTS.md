@@ -3,7 +3,7 @@
 
 
 ## What it is
-- Every request hits NPM first. Handles SSL certs, routes to the right container, controls access. [homelab-status /api/status: Nginx Proxy Manager]
+- No source describes it yet (see Unknown).
 
 ## Where it runs
 - Host: Hetzner. Compose folder `/home/mark/nginx-proxy-manager` [docker label]
@@ -14,6 +14,7 @@
 - Files present: `docker-compose.yml` [repo files]
 
 ## Unknown (no source has it yet)
+- what it is for (no homelab-status site or registry row)
 - which business it belongs to
 - how to run and test it (no scripts in package.json, Makefile or pyproject)
 - owner seat (agent-eos has no repo or system link)
